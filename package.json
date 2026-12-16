@@ -11,14 +11,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ropi-rmt/ENTREGAS_BACKEND_1.git"
+    "url": "git+https://github.com/ropi-rmt/BACKEND-TURNOS-RESERVAS"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/ropi-rmt/ENTREGAS_BACKEND_1/issues"
+    "url": "https://github.com/ropi-rmt/BACKEND-TURNOS-RESERVAS/issues"
   },
-  "homepage": "https://github.com/ropi-rmt/ENTREGAS_BACKEND_1#readme"
-}
+  "homepage": "https://github.com/ropi-rmt/BACKEND-TURNOS-RESERVAS#readme"
+   }
