@@ -13,3 +13,5 @@ manager.addService({
 console.log(manager.getServices());
 
 console.log(manager.getServiceById(1));
+
+console.log("probando");
