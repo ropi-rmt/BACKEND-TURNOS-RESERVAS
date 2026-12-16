@@ -1,6 +1,6 @@
 console.log("Sistema de gestión de turnos y reservas");
 
-import { ServiceManager } from "./ServiceManager.js";
+import { ServiceManager } from "./src/managers/ServiceManager.js";
 
 const manager = new ServiceManager();
 
