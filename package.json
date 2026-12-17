@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "Sistema backend de turnos y reservas",
   "main": "src/server.js",
-  
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node src/server.js",
@@ -20,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/ropi-rmt/BACKEND-TURNOS-RESERVAS/issues"
   },
-  "homepage": "https://github.com/ropi-rmt/BACKEND-TURNOS-RESERVAS#readme"
-   }
+  "homepage": "https://github.com/ropi-rmt/BACKEND-TURNOS-RESERVAS#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}

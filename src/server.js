@@ -1,4 +1,5 @@
-import { app } from "./app.js";
+import config from "./config/env.config.js";
 
-console.log("Aplicación inicializada correctamente");
-console.log(app);
+console.log("Configuración correcta");
+console.log("Puerto:", config.port);
+console.log("Entorno:", config.nodeEnv);
